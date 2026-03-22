@@ -1,0 +1,40 @@
+<input type="number" id="a" >
+<input type="number" id="b">
+<input type="number" id="c">
+<button onclick="plus()">plus</button>
+<button onclick="minus()">minus</button>
+<button onclick="krat()">krat</button>
+<button onclick="deleno()">deleno</button>
+<script>
+function plus() {
+        let a = document.getElementById("a").value
+        let b = document.getElementById("b").value
+        let c = document.getElementById("c").value
+        let vysledek = parseInt(a)+parseInt(b)+parseInt(c)   
+        alert(vysledek)
+
+    }
+function minus() {
+    let a = document.getElementById("a").value
+    let b = document.getElementById("b").value
+    let c = document.getElementById("c").value
+    let vysledek= parseInt(a)-parseInt(b)-parseInt(c)
+    alert(vysledek)
+
+}
+function krat() {
+    let a = document.getElementById("a").value
+    let b = document.getElementById("c").value
+    let c = document.getElementById("c").value
+    let vysledek= parseInt(a)*parseInt(b)*parseInt(c)
+    alert(vysledek)
+
+}
+function deleno() {
+    let a = document.getElementById("a").value
+    let b = document.getElementById("b").value
+    let c = document.getElementById("c").value
+    let vysledek= parseInt(a)/parseInt(b)/parseInt(c)
+    alert(vysledek)
+}
+</script>

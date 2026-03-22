@@ -1,0 +1,85 @@
+<input type="number" id="a">
+<input type="number" id="b">
+<input type="number" id="c">
+<button onclick="filip()">times</button>
+<button onclick="ffilip()">divide</button>
+<button onclick="dfsf()">plus</button>
+<button onclick="fah()">minus</button>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:12px;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+input{
+    padding:10px 14px;
+    border-radius:8px;
+    border:none;
+    font-size:16px;
+    width:120px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    transition:0.2s;
+}
+
+input:focus{
+    outline:none;
+    transform:scale(1.05);
+}
+
+button{
+    padding:10px 16px;
+    border:none;
+    border-radius:8px;
+    background:#ffffff;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    transition:0.2s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 6px 14px rgba(0,0,0,0.25);
+}
+</style>
+
+<script>
+    
+    function filip(){
+        let a =document.getElementById("a").value
+        let b =document.getElementById("b").value
+        let c =document.getElementById("c").value
+        let sum =parseInt(a)*parseInt(b)*parseInt(c)
+        alert(sum)
+        
+
+    }
+    function ffilip(){
+       let a =document.getElementById("a").value
+        let b =document.getElementById("b").value
+        let c =document.getElementById("c").value
+        let sum =parseInt(a)/parseInt(b)/parseInt(c) 
+        alert(sum) 
+    }
+    function dfsf(){
+        let a =document.getElementById("a").value
+        let b =document.getElementById("b").value
+        let c =document.getElementById("c").value
+        let sum =parseInt(a)+parseInt(b)+parseInt(c) 
+        alert(sum) 
+    }
+    function fah(){
+        let a =document.getElementById("a").value
+        let b =document.getElementById("b").value
+        let c =document.getElementById("c").value
+        let sum =parseInt(a)-parseInt(b)-parseInt(c) 
+        alert(sum) 
+    }
+    </script>
